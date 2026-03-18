@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1 style="display: flex; justify-content: center; color: rgb(0, 0, 0)">I</h1>
+    <div class="div">
+      <button class="btn" (click)="Show()">Cick me</button>
+      <p [style.color]="color" [style.font-size]="size">{{ message }}</p>
+    </div>
+    <h1 style="display: flex; justify-content: center; color: rgb(0, 0, 0)">II</h1>
+    <div class="div">
+      <input [(ngModel)]="input" />
+      <p>{{ input }}</p>
+      <p [style.color] = 'color'>type something in it</p>
+    </div>
+  </body>
+</html>
